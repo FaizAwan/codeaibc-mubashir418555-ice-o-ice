@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-ice-o-ice
-ice-o-ice by Mubashir khan
+# ice-o-ice
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/ice-o-ice/
